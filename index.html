@@ -729,6 +729,45 @@ body:has(#modal:not([hidden])) .lianafab{display:none}
 #recs .rec span{letter-spacing:-.2px}
 @media (max-width:400px){#recs.recs{gap:3px!important}#recs .rec{padding:2px 3px!important;gap:2px!important;font-size:11.5px!important}#recs .rec img,#recs .rec svg{width:13px!important;height:13px!important}}
 #recs .rec span.lg{font-size:10.5px}
+
+
+.ggrade{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important}
+.gtile.gmini{padding:4px 3px 5px!important;gap:3px!important;border-width:2px!important;border-radius:12px!important}
+.gtile.gmini .gface{display:block;width:100%;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#0b0e15}
+.gtile.gmini .gface svg,.gtile.gmini .gface img{width:100%;height:100%;object-fit:cover;display:block}
+.gtile.gmini.bloq .gface{filter:grayscale(1) brightness(.35)}
+.gtile.gmini .gnv{position:absolute;top:2px;left:2px;min-width:22px;height:22px;padding:0 4px;border-radius:11px;background:#f2b705;color:#1a1206;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 3px #000a}
+.gtile.gmini .gsis{position:absolute;top:calc(100% - 44px);right:2px;width:22px;height:22px;border-radius:50%;background:#0b0e15;border:1.5px solid var(--sc);display:flex;align-items:center;justify-content:center;color:var(--sc)}
+.gtile.gmini .gsis svg,.gtile.gmini .gsis img{width:13px;height:13px}
+.gtile.gmini .gnome{font-size:11px;line-height:1.1;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--mute,#9aa3b2)}
+.gtile.gmini .gst{top:2px;right:2px}.gtile.gmini .gaf{position:absolute;bottom:22px;left:4px;font-size:10px;color:#e0457b;font-weight:800;text-shadow:0 1px 2px #000}
+.gtile.gmini .gnovo{top:auto;bottom:22px;right:2px;left:auto}
+@media (min-width:700px){.ggrade{grid-template-columns:repeat(6,minmax(0,1fr))!important}}
+.trcomo{display:flex;gap:10px;align-items:flex-start;margin:12px 8px 10px;padding:10px;border-radius:12px;background:#121a2a;border:1px solid #2a3a5a}.trcomo .trico{font-size:22px}.trcomo small{display:block;color:#c9d2e3;font-size:13px;line-height:1.35;margin-top:2px}
+
+
+.vres h3{margin:0 0 6px}
+.vchips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 8px}
+.vchip{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:16px;background:#0b0e15;border:1px solid #3a4560;font-size:15px;animation:vpop .45s cubic-bezier(.3,1.6,.5,1) both}
+.vchip b{font-variant-numeric:tabular-nums;color:#ffe08a}.vchip.pronto{box-shadow:0 0 0 2px #f2b70555}
+.vchip .vxp{font-style:normal;font-weight:800;font-size:11px;background:#2b6bd6;color:#fff;border-radius:6px;padding:1px 4px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px;margin:0 0 6px}
+.vgh{display:flex;gap:8px;align-items:center;padding:6px;border-radius:12px;background:#121826;border:1px solid #2a3348;animation:vpop .5s both;animation-delay:var(--d)}
+.vgh.subiu{border-color:#f2b705;box-shadow:0 0 12px #f2b70533}
+.vgh .vgav{width:44px;height:44px;border-radius:10px;overflow:hidden;flex:none;background:#0b0e15}.vgh .vgav svg,.vgh .vgav img{width:100%;height:100%;object-fit:cover;display:block}
+.vgtx{min-width:0;flex:1;display:flex;flex-direction:column;gap:2px}.vgtx b{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vgnv{font-size:12px;color:#9aa3b2}.vgnv em{font-style:normal;color:#ffd24a;font-weight:800;animation:vbrilho 1.2s ease-in-out 1.2s 2}
+.vgbar{height:6px;border-radius:3px;background:#263044;overflow:hidden}.vgbar i{display:block;height:100%;background:linear-gradient(90deg,#2b6bd6,#5fb0ff);width:var(--ate);animation:vbar 1.1s ease-out both;animation-delay:calc(var(--d) + .3s)}
+.vgtx small{font-size:11.5px;color:#9aa3b2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vext{animation:vpop .45s both;animation-delay:var(--d);margin:2px 0}
+.moedavoa{position:fixed;z-index:9999;pointer-events:none;width:18px;height:18px}.moedavoa svg,.moedavoa img{width:18px;height:18px}
+#recs .rec.pulsa{animation:vpulsa .35s ease-out}
+@keyframes vpop{from{opacity:0;transform:scale(.85) translateY(6px)}to{opacity:1;transform:none}}
+@keyframes vbar{from{width:var(--de)}to{width:var(--ate)}}
+@keyframes vbrilho{50%{text-shadow:0 0 10px #ffd24a}}
+@keyframes vpulsa{50%{transform:scale(1.12);border-color:#f2b705!important}}
+@media (prefers-reduced-motion:reduce){.vchip,.vgh,.vext,.vgbar i{animation:none!important}}
+.vres.visto .vchip,.vres.visto .vgh,.vres.visto .vext,.vres.visto .vgbar i{animation:none!important}
 </style></style>
 </head>
 <body>
@@ -738,7 +777,7 @@ body:has(#modal:not([hidden])) .lianafab{display:none}
 <path d="M256 160 L330 188 L330 262 C330 312 296 342 256 360 C216 342 182 312 182 262 L182 188 Z" fill="#e0352b" stroke="#fff3c4" stroke-width="10" stroke-linejoin="round"/>
 <path d="M214 236 l18 -26 l24 20 l24 -20 l18 26 l-8 42 h-68 z" fill="#f2b705" stroke="#8a5a00" stroke-width="5" stroke-linejoin="round"/>
 
-</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><button data-acao="jogar">Jogar</button><small>v48 · © Reino_De_Ferro+</small></div>
+</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><button data-acao="jogar">Jogar</button><small>v49 · © Reino_De_Ferro+</small></div>
 <header class="topo"><button class="perfil" id="perfilTopo" data-acao="perfil" aria-label="Perfil do Comandante"></button><div class="recs" id="recs"></div></header>
 <main id="tela"></main>
 <nav class="abas" id="abas">
@@ -751,6 +790,6 @@ body:has(#modal:not([hidden])) .lianafab{display:none}
 </nav>
 <div class="modal" id="modal" hidden><div class="caixa" id="caixa" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast"></div>
-<script src="jogo.63262595.js"></script>
+<script src="jogo.5f4726a1.js"></script>
 </body>
 </html>
