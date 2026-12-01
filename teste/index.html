@@ -768,6 +768,54 @@ body:has(#modal:not([hidden])) .lianafab{display:none}
 @keyframes vpulsa{50%{transform:scale(1.12);border-color:#f2b705!important}}
 @media (prefers-reduced-motion:reduce){.vchip,.vgh,.vext,.vgbar i{animation:none!important}}
 .vres.visto .vchip,.vres.visto .vgh,.vres.visto .vext,.vres.visto .vgbar i{animation:none!important}
+
+
+#abas.abas2{gap:0!important;padding:2px 2px calc(2px + env(safe-area-inset-bottom))!important}
+#abas.abas2 button{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:5px 0 4px!important;font-size:11.5px!important;font-weight:700;letter-spacing:-.2px;line-height:1.1;white-space:nowrap!important;min-width:0;flex:1}
+#abas.abas2 .abico{display:flex;width:24px;height:24px}#abas.abas2 .abico svg,#abas.abas2 .abico img{width:24px;height:24px}
+#abas.abas2 .abtx{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+#abas.abas2 button[aria-current="true"] .abico{color:#f2b705;filter:drop-shadow(0 0 4px #f2b70566)}
+@media (min-width:700px){#abas.abas2 button{font-size:13px!important}}
+.trat{margin-top:8px;padding:8px 10px;border-radius:10px;background:#13203a;border:1px solid #2b6bd6;font-size:13.5px}
+
+.vbonus{margin:0 0 8px}.vbonus small{display:block;color:#ffd24a;font-weight:800;font-size:12px;letter-spacing:.5px;text-transform:uppercase;margin-bottom:4px}
+.vbonus>div{display:flex;flex-wrap:wrap;gap:6px}
+.vbon{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:12px;background:linear-gradient(135deg,#2a2210,#171b26);border:1.5px solid #f2b705;font-size:13.5px;animation:vbonus .6s cubic-bezier(.3,1.7,.5,1) both;animation-delay:var(--d)}
+.vbon svg,.vbon img{width:18px;height:18px}
+.vchip.vmult{font-size:12.5px;font-weight:700}
+@keyframes vbonus{0%{opacity:0;transform:rotateY(90deg) scale(.6)}60%{opacity:1;transform:rotateY(-10deg) scale(1.08)}100%{transform:none}}
+.vres.visto .vbon{animation:none!important}
+
+
+.card.misslist{position:relative;overflow:hidden;isolation:isolate}
+.card.misslist::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,18,28,.78),rgba(14,18,28,.9)),var(--cidbg) center 35%/cover;opacity:.95}
+.card.misslist .miss{background:rgba(14,18,28,.45);border-radius:10px;backdrop-filter:blur(1px)}
+.cidchip{background-image:linear-gradient(rgba(14,18,28,.72),rgba(14,18,28,.72)),var(--cidbg)!important;background-size:cover!important;background-position:center!important}
+.cidchip:not(.sec){background-image:linear-gradient(rgba(150,90,30,.55),rgba(150,90,30,.55)),var(--cidbg)!important}
+
+
+.nvup{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 45%,#3a2a0acc,#05070cf2 70%);animation:nvfade .35s ease-out both;overflow:hidden}
+.nvup.sai{animation:nvfade .3s reverse both}
+.nvraios{position:absolute;width:160vmax;height:160vmax;background:repeating-conic-gradient(from 0deg,#f2b70522 0 8deg,transparent 8deg 20deg);animation:nvgira 14s linear infinite;mask:radial-gradient(circle,#000 10%,transparent 60%)}
+.nvfagulha{position:absolute;left:50%;top:45%;width:6px;height:6px;border-radius:50%;background:#ffd24a;box-shadow:0 0 8px #ffb000;transform:rotate(var(--a)) translateY(0);animation:nvfag 1.4s ease-out var(--t) both}
+.nvbox{position:relative;text-align:center;color:#fff;padding:22px 26px;min-width:240px}
+.nvbox small{display:block;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#ffd24a;animation:nvsobe .5s .1s both}
+.nvnum{position:relative;height:120px;font:900 104px/120px var(--fonte-tit,Georgia),serif;color:#ffd24a;text-shadow:0 0 30px #f2b705aa,0 6px 0 #6b4a05}
+.nvnum span{position:absolute;inset:0}.nvde{animation:nvsai .5s .5s both}.nvpara{animation:nventra .7s .75s cubic-bezier(.2,1.8,.4,1) both}
+.nvbox b{display:block;font-size:22px;margin:4px 0 8px;animation:nvsobe .5s .9s both}
+.nvbox ul{list-style:none;padding:0;margin:0 0 14px;font-size:15px}.nvbox li{margin:4px 0;animation:nvsobe .4s var(--d) both}
+.nvok{animation:nvsobe .4s 1.8s both;min-width:180px}
+@keyframes nvfade{from{opacity:0}to{opacity:1}}
+@keyframes nvgira{to{transform:rotate(360deg)}}
+@keyframes nvfag{0%{opacity:0;transform:rotate(var(--a)) translateY(0) scale(.5)}20%{opacity:1}100%{opacity:0;transform:rotate(var(--a)) translateY(-42vmin) scale(1.2)}}
+@keyframes nvsobe{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes nvsai{to{opacity:0;transform:translateY(-50px) scale(.6)}}
+@keyframes nventra{from{opacity:0;transform:scale(2.4)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.nvup *{animation-duration:.01s!important;animation-delay:0s!important}}
+#abas.abas2{display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr))!important;flex-wrap:nowrap!important}
+#abas.abas2 button{font-size:11.5px!important;letter-spacing:-.45px!important}
+@media (max-width:370px){#abas.abas2 button{font-size:10.5px!important}}
+@media (max-width:400px) and (min-width:371px){#abas.abas2 button{font-size:11px!important}}
 </style></style>
 </head>
 <body>
@@ -777,7 +825,7 @@ body:has(#modal:not([hidden])) .lianafab{display:none}
 <path d="M256 160 L330 188 L330 262 C330 312 296 342 256 360 C216 342 182 312 182 262 L182 188 Z" fill="#e0352b" stroke="#fff3c4" stroke-width="10" stroke-linejoin="round"/>
 <path d="M214 236 l18 -26 l24 20 l24 -20 l18 26 l-8 42 h-68 z" fill="#f2b705" stroke="#8a5a00" stroke-width="5" stroke-linejoin="round"/>
 
-</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><button data-acao="jogar">Jogar</button><small>v49 · © Reino_De_Ferro+</small></div>
+</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><button data-acao="jogar">Jogar</button><small>v50 · © Reino_De_Ferro+</small></div>
 <header class="topo"><button class="perfil" id="perfilTopo" data-acao="perfil" aria-label="Perfil do Comandante"></button><div class="recs" id="recs"></div></header>
 <main id="tela"></main>
 <nav class="abas" id="abas">
@@ -790,6 +838,6 @@ body:has(#modal:not([hidden])) .lianafab{display:none}
 </nav>
 <div class="modal" id="modal" hidden><div class="caixa" id="caixa" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast"></div>
-<script src="jogo.5f4726a1.js"></script>
+<script src="jogo.21e6302f.js"></script>
 </body>
 </html>
