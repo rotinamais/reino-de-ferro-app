@@ -867,6 +867,45 @@ body:is(.fundo-herois,.fundo-campanha,.fundo-mensagens,.fundo-guia){background-c
 body:is(.fundo-herois,.fundo-campanha,.fundo-mensagens,.fundo-guia) #tela .card{background:rgba(22,18,14,.8);border-color:rgba(242,183,5,.3);backdrop-filter:blur(2px)}
 body:is(.fundo-herois,.fundo-campanha,.fundo-mensagens,.fundo-guia) #tela h2{text-shadow:0 2px 8px #000}
 body.fundo-mensagens .chatlista{background:rgba(13,17,26,.82)}
+
+
+#modal.combg::before{content:'';position:fixed;inset:0;z-index:0;background:var(--pbg) center 30%/cover no-repeat;filter:blur(3px) brightness(.8) saturate(1.15);transform:scale(1.06);pointer-events:none}
+#modal.combg::after{content:'';position:fixed;inset:0;z-index:0;background:linear-gradient(180deg,rgba(40,26,10,.25),rgba(12,9,6,.6));pointer-events:none}
+#modal.combg #caixa{position:relative;z-index:1;background:transparent!important}
+#modal.combg #caixa .card{background:rgba(22,18,14,.8);border-color:rgba(242,183,5,.3);backdrop-filter:blur(2px)}
+#modal.combg #xfechar{z-index:3}
+#modal.combg #caixa .botoes[style*="sticky"]{background:rgba(22,18,14,.92)!important}
+
+
+.lianatopo2{display:flex;gap:10px;align-items:flex-end;margin:0 46px 10px 0}
+.lianatopo2 img{width:96px;height:120px;object-fit:cover;object-position:top;border-radius:12px;border:2px solid #f2b705;flex:none;animation:vpop .5s both}
+.lbalao{position:relative;background:rgba(22,18,14,.88);border:1px solid #6b5520;border-radius:14px 14px 14px 4px;padding:8px 12px;animation:vpop .5s .15s both}
+.lbalao b{color:#ffd24a;font-size:13px}.lbalao p{margin:2px 0 0;font-size:14.5px;line-height:1.35}
+.pprog{background:rgba(22,18,14,.85);border:1px solid #6b5520;border-radius:14px;padding:10px 12px;margin:0 0 10px}
+.pbarra{position:relative;height:12px;border-radius:6px;background:#2b2418;margin:8px 22px 4px 0}
+.pbarra i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,#f2b705,#ff7a3d);transition:width .6s}
+.pbau{position:absolute;right:-24px;top:50%;transform:translateY(-50%);font-size:24px;filter:grayscale(1) brightness(.7)}
+.pbau.pronto{filter:none;animation:vbalanca 1s ease-in-out infinite}.pbau.aberto{filter:none}
+.pbaubtn{animation:vbrilho2 1.4s ease-in-out infinite}
+.pmlista{display:flex;flex-direction:column;gap:8px}
+.pmis{display:flex;gap:10px;align-items:center;padding:10px;border-radius:14px;background:rgba(22,18,14,.85);border:1px solid rgba(242,183,5,.25);animation:pentra .45s var(--d) both}
+.pmis.feito{border-color:#3d8a4a;background:rgba(18,32,20,.85)}.pmis.feito .ptx b{color:#9fe0a8}
+.pico{position:relative;width:52px;height:52px;flex:none;border-radius:12px;background:#121826;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pico img{width:100%;height:100%;object-fit:cover}.pico span{font-size:26px}
+.pico em{position:absolute;left:2px;top:2px;min-width:18px;height:18px;border-radius:9px;background:#f2b705;color:#1a1206;font-style:normal;font-weight:800;font-size:11px;display:flex;align-items:center;justify-content:center}
+.pmis.feito .pico em{background:#3d8a4a;color:#fff}
+.ptx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.ptx b{font-size:14.5px;line-height:1.25}.ptx small{color:#9aa3b2;font-size:12.5px;line-height:1.3}
+.ppremio{align-self:flex-start;font-size:12px;font-weight:800;color:#ffd24a;display:inline-flex;align-items:center;gap:3px}
+.pmis .pbts{display:flex;flex-direction:column;gap:4px;flex:none;max-width:42%}.pmis .pbts button{white-space:normal;font-size:12.5px;line-height:1.2}
+.pok{font-weight:800;color:#7fe08a;font-size:13px}
+.celeb{position:fixed;inset:0;z-index:10001;pointer-events:none;display:flex;align-items:center;justify-content:center}
+.celeb i{position:absolute;left:50%;top:45%;width:9px;height:9px;border-radius:2px;background:var(--c);animation:celeb 1.4s ease-out var(--t) both}
+.celeb div{background:rgba(22,18,14,.95);border:2px solid #f2b705;border-radius:14px;padding:12px 18px;text-align:center;animation:vpop .5s both}
+.celeb b{display:block;color:#ffd24a;font-size:18px}.celeb small{color:#fff;font-size:13px}
+@keyframes celeb{0%{opacity:1;transform:rotate(var(--a)) translateY(0)}100%{opacity:0;transform:rotate(var(--a)) translateY(-38vmin) rotate(180deg)}}
+@keyframes pentra{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+@keyframes vbalanca{50%{transform:translateY(-50%) rotate(-12deg) scale(1.15)}}
+@keyframes vbrilho2{50%{box-shadow:0 0 16px #f2b705aa}}
 </style></style>
 </head>
 <body>
@@ -876,7 +915,7 @@ body.fundo-mensagens .chatlista{background:rgba(13,17,26,.82)}
 <path d="M256 160 L330 188 L330 262 C330 312 296 342 256 360 C216 342 182 312 182 262 L182 188 Z" fill="#e0352b" stroke="#fff3c4" stroke-width="10" stroke-linejoin="round"/>
 <path d="M214 236 l18 -26 l24 20 l24 -20 l18 26 l-8 42 h-68 z" fill="#f2b705" stroke="#8a5a00" stroke-width="5" stroke-linejoin="round"/>
 
-</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><button data-acao="jogar">Jogar</button><small>v54 · © Reino_De_Ferro+</small></div>
+</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><button data-acao="jogar">Jogar</button><small>v55 · © Reino_De_Ferro+</small></div>
 <header class="topo"><button class="perfil" id="perfilTopo" data-acao="perfil" aria-label="Perfil do Comandante"></button><div class="recs" id="recs"></div></header>
 <main id="tela"></main>
 <nav class="abas" id="abas">
@@ -889,6 +928,6 @@ body.fundo-mensagens .chatlista{background:rgba(13,17,26,.82)}
 </nav>
 <div class="modal" id="modal" hidden><div class="caixa" id="caixa" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast"></div>
-<script src="jogo.c899613a.js"></script>
+<script src="jogo.27b71948.js"></script>
 </body>
 </html>
