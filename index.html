@@ -906,6 +906,36 @@ body.fundo-mensagens .chatlista{background:rgba(13,17,26,.82)}
 @keyframes pentra{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
 @keyframes vbalanca{50%{transform:translateY(-50%) rotate(-12deg) scale(1.15)}}
 @keyframes vbrilho2{50%{box-shadow:0 0 16px #f2b705aa}}
+
+
+.mobtn{width:100%;margin:8px 0;display:flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(180deg,#8a5a1c,#5a3a12);border:1px solid #ffd24a;animation:mopulso 1.6s ease-in-out infinite}
+.mobtn b{background:#d33;color:#fff;border-radius:10px;padding:0 7px;font-size:13px}
+@keyframes mopulso{50%{box-shadow:0 0 14px rgba(255,210,74,.7)}}
+.mogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.moitem{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;background:radial-gradient(circle at 50% 30%,color-mix(in srgb,var(--mc) 35%,transparent),rgba(0,0,0,.35));border:1px solid var(--mc);border-radius:12px;color:#fff;text-align:center}
+.moitem b{font-size:12px;line-height:1.1}.moitem small{font-size:10px;opacity:.75;line-height:1.1}
+.moitem em{font-style:normal;font-size:11px;background:var(--mc);color:#1a1206;border-radius:8px;padding:1px 8px;margin-top:3px;font-weight:700}
+.moimg{width:54px;height:54px;display:grid;place-items:center;font-size:38px;object-fit:contain;animation:mobal 2.4s ease-in-out infinite}
+@keyframes mobal{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg) translateY(-2px)}}
+.movazia{text-align:center;font-size:42px;padding:10px}.movazia p{font-size:13px;opacity:.75}
+.mopen{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:rgba(0,0,0,.72);overflow:hidden}
+.mobox{position:relative;z-index:2;text-align:center;color:#fff;min-width:240px;max-width:86vw;padding:18px;border-radius:16px;background:linear-gradient(180deg,rgba(60,40,14,.95),rgba(20,14,8,.95));border:2px solid #ffd24a}
+.moanim{display:grid;place-items:center;margin:-60px auto 6px;width:110px;height:110px}
+.moanim .moimg{width:110px;height:110px;font-size:80px;animation:moabre .9s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes moabre{0%{transform:scale(.3) rotate(0)}30%{transform:scale(1) rotate(-12deg)}45%{transform:rotate(12deg)}60%{transform:rotate(-8deg)}100%{transform:scale(1.08) rotate(0)}}
+.mobox ul{list-style:none;padding:0;margin:10px 0;display:grid;gap:5px;text-align:left}
+.mobox li{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.07);border-radius:8px;padding:5px 8px;opacity:0;animation:moli .4s ease-out var(--d) forwards}
+.mobox li b{color:#ffd24a}.mobox li.moex{color:#7fe08a}
+@keyframes moli{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+.mobox small{opacity:.6}
+.medgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.medcard{display:flex;flex-direction:column;align-items:center;text-align:center;gap:3px;padding:10px 8px;border-radius:12px;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.12)}
+.medcard b{font-size:14px}.medcard small{font-size:11px;line-height:1.2}.medcard .barra,.medcard>div:not(.med):not(.medpips){width:100%}
+.medcard.bloq .med{filter:grayscale(1) brightness(.6)}
+.med{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#fff8,transparent 45%),var(--gc);border:3px solid color-mix(in srgb,var(--gc) 60%,#000);box-shadow:0 0 0 3px rgba(0,0,0,.4)}
+.med.g3{box-shadow:0 0 14px #ffd24a,0 0 0 3px rgba(0,0,0,.4)}
+.medimg{width:60px;height:60px;font-size:32px;display:grid;place-items:center;object-fit:contain;border-radius:50%}
+.medpips{display:flex;gap:4px}.medpips i{width:16px;height:6px;border-radius:3px}
 </style></style>
 </head>
 <body>
@@ -915,7 +945,7 @@ body.fundo-mensagens .chatlista{background:rgba(13,17,26,.82)}
 <path d="M256 160 L330 188 L330 262 C330 312 296 342 256 360 C216 342 182 312 182 262 L182 188 Z" fill="#e0352b" stroke="#fff3c4" stroke-width="10" stroke-linejoin="round"/>
 <path d="M214 236 l18 -26 l24 20 l24 -20 l18 26 l-8 42 h-68 z" fill="#f2b705" stroke="#8a5a00" stroke-width="5" stroke-linejoin="round"/>
 
-</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><button data-acao="jogar">Jogar</button><small>v55 · © Reino_De_Ferro+</small></div>
+</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><button data-acao="jogar">Jogar</button><small>v56 · © Reino_De_Ferro+</small></div>
 <header class="topo"><button class="perfil" id="perfilTopo" data-acao="perfil" aria-label="Perfil do Comandante"></button><div class="recs" id="recs"></div></header>
 <main id="tela"></main>
 <nav class="abas" id="abas">
@@ -928,6 +958,6 @@ body.fundo-mensagens .chatlista{background:rgba(13,17,26,.82)}
 </nav>
 <div class="modal" id="modal" hidden><div class="caixa" id="caixa" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast"></div>
-<script src="jogo.27b71948.js"></script>
+<script src="jogo.e0c55b8c.js"></script>
 </body>
 </html>
