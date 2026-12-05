@@ -1136,6 +1136,27 @@ body:is(.fundo-herois,.fundo-campanha,.fundo-mensagens,.fundo-guia,.fundo-alianc
   .cheia .cidwrap{height:var(--cidh,calc(100dvh - var(--hud-h,110px) - var(--nav-h,70px) - 70px))!important;margin-top:4px!important;border:1px solid #f2b70544!important;border-radius:12px}
   #cidwrap{align-items:flex-start!important}
 }
+
+.mntopo{display:flex;gap:10px;align-items:center;justify-content:space-between;background:linear-gradient(120deg,#3a0f1acc,#0d0f16cc)!important}
+.mntopo small{display:block;font-size:11.5px;line-height:1.35;margin-top:2px}
+.mntes{display:flex;flex-direction:column;align-items:center;gap:2px;white-space:nowrap;padding:6px 8px;border-radius:10px;background:#f2b7051a}
+.mntes small{font-size:10px;opacity:.8}
+.mncard .reltopo>div{flex:1;min-width:0}
+.mncard .reltopo small{display:block;font-size:11.5px}
+.mnpreco{white-space:nowrap;text-align:right;font-size:14px}
+.mncard>button{margin-top:6px}
+.mnin{flex:1;min-width:0;width:auto}
+
+#modal.autobg::before{content:'';position:fixed;inset:0;z-index:0;background:var(--abg) center 35%/cover no-repeat;filter:blur(1px) brightness(.85) saturate(1.2);transform:scale(1.02);pointer-events:none}
+#modal.autobg::after{content:'';position:fixed;inset:0;z-index:0;background:linear-gradient(180deg,rgba(10,10,16,.55),rgba(10,9,8,.35) 40%,rgba(10,9,8,.7));pointer-events:none}
+#modal.autobg #caixa{position:relative;z-index:1;background:transparent!important;box-shadow:none!important;border-color:transparent!important}
+#modal.autobg #caixa .card,#modal.autobg .relcena{background:rgba(16,16,22,.62)!important;border-color:rgba(242,183,5,.28)!important;backdrop-filter:blur(3px)}
+#modal.autobg #xfechar{z-index:3}
+#modal.autobg h1,#modal.autobg h2,#modal.autobg h3{text-shadow:0 2px 6px #000}
+body.fundo-terras::before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,14,8,.35),rgba(12,9,6,.7)),url(arte/cid_epilogo.webp) center top/cover no-repeat;pointer-events:none}
+body.fundo-loja::before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(40,26,10,.3),rgba(20,14,8,.65)),url(arte/fundo_guardioes.webp) center top/cover no-repeat;pointer-events:none}
+#modal.autobg .duelo2{background:rgba(16,16,22,.35)!important;border-color:rgba(242,183,5,.3)!important;backdrop-filter:blur(2px)}
+#caixa>.sub,#caixa>.card,#caixa>button{flex-shrink:0}
 </style></style>
 </head>
 <body>
@@ -1145,7 +1166,7 @@ body:is(.fundo-herois,.fundo-campanha,.fundo-mensagens,.fundo-guia,.fundo-alianc
 <path d="M256 160 L330 188 L330 262 C330 312 296 342 256 360 C216 342 182 312 182 262 L182 188 Z" fill="#e0352b" stroke="#fff3c4" stroke-width="10" stroke-linejoin="round"/>
 <path d="M214 236 l18 -26 l24 20 l24 -20 l18 26 l-8 42 h-68 z" fill="#f2b705" stroke="#8a5a00" stroke-width="5" stroke-linejoin="round"/>
 
-</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><div class="cargatx">Verificando atualizações…</div><button data-acao="jogar" disabled>Jogar</button><small>v82 · © Reino_De_Ferro+</small></div>
+</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><div class="cargatx">Verificando atualizações…</div><button data-acao="jogar" disabled>Jogar</button><small>v83 · © Reino_De_Ferro+</small></div>
 <header class="topo"><button class="perfil" id="perfilTopo" data-acao="perfil" aria-label="Perfil do Comandante"></button><div class="recs" id="recs"></div></header>
 <main id="tela"></main>
 <nav class="abas" id="abas">
@@ -1158,6 +1179,6 @@ body:is(.fundo-herois,.fundo-campanha,.fundo-mensagens,.fundo-guia,.fundo-alianc
 </nav>
 <div class="modal" id="modal" hidden><div class="caixa" id="caixa" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast"></div>
-<script src="jogo.5fd619ef.js"></script>
+<script src="jogo.2bc7a6e0.js"></script>
 </body>
 </html>
