@@ -980,6 +980,17 @@ h2{margin:6px 0 8px}
 .gtcheia .gtlink{font-size:15.5px;padding:7px 2px}
 
 .arena2.comfundo{background:linear-gradient(#0b0f1855,#0b0f1888),var(--batbg,url(arte/arena.webp)) center 62%/cover no-repeat!important}
+
+
+#modal.batbg::before{content:'';position:fixed;inset:0;z-index:0;background:var(--batbg) center 55%/cover no-repeat;pointer-events:none}
+#modal.batbg::after{content:'';position:fixed;inset:0;z-index:0;background:linear-gradient(180deg,rgba(8,10,16,.85) 0%,rgba(8,10,16,.3) 18%,rgba(8,10,16,.15) 30%,rgba(8,10,16,.25) 60%,rgba(8,10,16,.8) 100%);pointer-events:none}
+#modal.batbg #caixa{position:relative;z-index:1;background:transparent!important;box-shadow:none!important;border-color:transparent!important}
+#modal.batbg #xfechar{z-index:3}
+#modal.batbg .arena2.comfundo{background:transparent!important;border-color:rgba(242,183,5,.25)!important;box-shadow:none!important}
+#modal.batbg .lt{background:rgba(12,14,20,.72)!important;backdrop-filter:blur(2px)}
+#modal.batbg .log{background:rgba(12,14,20,.78)!important}
+#modal.batbg .vres{background:rgba(16,14,12,.86)!important;backdrop-filter:blur(3px)}
+#modal.batbg h3,#modal.batbg .lin .mute{text-shadow:0 2px 4px #000}
 </style></style>
 </head>
 <body>
@@ -989,7 +1000,7 @@ h2{margin:6px 0 8px}
 <path d="M256 160 L330 188 L330 262 C330 312 296 342 256 360 C216 342 182 312 182 262 L182 188 Z" fill="#e0352b" stroke="#fff3c4" stroke-width="10" stroke-linejoin="round"/>
 <path d="M214 236 l18 -26 l24 20 l24 -20 l18 26 l-8 42 h-68 z" fill="#f2b705" stroke="#8a5a00" stroke-width="5" stroke-linejoin="round"/>
 
-</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><button data-acao="jogar">Jogar</button><small>v67 · © Reino_De_Ferro+</small></div>
+</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><button data-acao="jogar">Jogar</button><small>v68 · © Reino_De_Ferro+</small></div>
 <header class="topo"><button class="perfil" id="perfilTopo" data-acao="perfil" aria-label="Perfil do Comandante"></button><div class="recs" id="recs"></div></header>
 <main id="tela"></main>
 <nav class="abas" id="abas">
@@ -1002,6 +1013,6 @@ h2{margin:6px 0 8px}
 </nav>
 <div class="modal" id="modal" hidden><div class="caixa" id="caixa" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast"></div>
-<script src="jogo.a7878a94.js"></script>
+<script src="jogo.1bf12f35.js"></script>
 </body>
 </html>
