@@ -1102,6 +1102,13 @@ button.sec:not(:disabled):active{background:rgba(242,183,5,.25)!important}
 #modal.combg::after{background:linear-gradient(180deg,rgba(30,20,8,.2),rgba(10,8,6,.5))!important}
 #modal.combg .card{background:rgba(14,14,18,.6)!important;backdrop-filter:blur(3px)}
 body:is(.fundo-herois,.fundo-campanha,.fundo-mensagens,.fundo-guia,.fundo-alianca) #tela .card{background:rgba(18,15,12,.62)!important}
+
+
+#abertura .carga i{animation:none!important;width:5%;transition:width .35s ease}
+#abertura .cargatx{font-size:13px;color:#e8d8b8;margin-top:6px;min-height:18px;text-shadow:0 1px 3px #000}
+#abertura button{opacity:1!important;animation:none!important}
+#abertura button:disabled{opacity:.4!important;filter:grayscale(.6)}
+#abertura button.pronto{animation:aparece .4s ease-out, mopulso 1.8s ease-in-out .4s infinite!important}
 </style></style>
 </head>
 <body>
@@ -1111,7 +1118,7 @@ body:is(.fundo-herois,.fundo-campanha,.fundo-mensagens,.fundo-guia,.fundo-alianc
 <path d="M256 160 L330 188 L330 262 C330 312 296 342 256 360 C216 342 182 312 182 262 L182 188 Z" fill="#e0352b" stroke="#fff3c4" stroke-width="10" stroke-linejoin="round"/>
 <path d="M214 236 l18 -26 l24 20 l24 -20 l18 26 l-8 42 h-68 z" fill="#f2b705" stroke="#8a5a00" stroke-width="5" stroke-linejoin="round"/>
 
-</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><button data-acao="jogar">Jogar</button><small>v78 · © Reino_De_Ferro+</small></div>
+</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><div class="cargatx">Verificando atualizações…</div><button data-acao="jogar" disabled>Jogar</button><small>v79 · © Reino_De_Ferro+</small></div>
 <header class="topo"><button class="perfil" id="perfilTopo" data-acao="perfil" aria-label="Perfil do Comandante"></button><div class="recs" id="recs"></div></header>
 <main id="tela"></main>
 <nav class="abas" id="abas">
@@ -1124,6 +1131,6 @@ body:is(.fundo-herois,.fundo-campanha,.fundo-mensagens,.fundo-guia,.fundo-alianc
 </nav>
 <div class="modal" id="modal" hidden><div class="caixa" id="caixa" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast"></div>
-<script src="jogo.fe0d2e59.js"></script>
+<script src="jogo.ddad3268.js"></script>
 </body>
 </html>
