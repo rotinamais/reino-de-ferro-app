@@ -991,6 +991,35 @@ h2{margin:6px 0 8px}
 #modal.batbg .log{background:rgba(12,14,20,.78)!important}
 #modal.batbg .vres{background:rgba(16,14,12,.86)!important;backdrop-filter:blur(3px)}
 #modal.batbg h3,#modal.batbg .lin .mute{text-shadow:0 2px 4px #000}
+
+#abas.abas2{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:3px!important;padding:3px 4px calc(3px + env(safe-area-inset-bottom))!important}
+#abas.abas2 button{flex-direction:row!important;gap:5px!important;height:32px;min-height:32px!important;padding:0 4px!important;font-size:12.5px!important;letter-spacing:-.2px!important;border-radius:8px!important;justify-content:center}
+#abas.abas2 .abico,#abas.abas2 .abico svg,#abas.abas2 .abico img{width:18px!important;height:18px!important;flex:none}
+#abas.abas2 button[aria-current="true"]{background:linear-gradient(180deg,#f2b705,#b9790e)!important;color:#1a1206!important;box-shadow:0 0 10px #f2b70566,inset 0 1px 0 #fff6!important;text-shadow:none!important}
+#abas.abas2 button[aria-current="true"] .abico{color:#1a1206!important;filter:none!important}
+#abas.abas2 button.badge::after{top:3px!important;right:4px!important}
+@media (max-width:370px){#abas.abas2 button{font-size:11px!important;gap:3px!important}#abas.abas2 .abico,#abas.abas2 .abico svg{width:16px!important;height:16px!important}}
+
+body.fundo-alianca::before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(40,26,10,.35),rgba(20,14,8,.7)),url(arte/fundo_guardioes.webp) center top/cover no-repeat;pointer-events:none}
+body.fundo-alianca{background-color:#2a1d10}
+body.fundo-alianca #tela .card{background:rgba(22,18,14,.82);border-color:rgba(242,183,5,.3);backdrop-filter:blur(2px)}
+body.fundo-alianca .chatlista{background:rgba(13,17,26,.82)}
+.alitopo{display:flex;align-items:center;gap:10px}.alitx{flex:1;min-width:0;display:flex;flex-direction:column}.alitx small{font-size:12px;opacity:.85}
+.alitag{color:#f2b705;font-size:.85em}
+.aliemb{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffd36b,#9a6a12);color:#1a1206;flex:none;box-shadow:0 0 0 2px #5a3a0a}
+.aliemb svg{width:20px;height:20px}.aliemb.grande{width:52px;height:52px}.aliemb.grande svg{width:30px;height:30px}
+.alimural{display:flex;align-items:flex-start;gap:8px;padding:8px 10px!important}.alimural p{flex:1;margin:0;font-size:14px}
+.aliitem,.alimem,.aliaj{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #ffffff12}
+.aliitem>div,.alimem>div:first-of-type,.aliaj>div{flex:1;min-width:0;display:flex;flex-direction:column}
+.alion{width:9px;height:9px;border-radius:50%;background:#555;flex:none}.alion.on{background:#3ddc6a;box-shadow:0 0 6px #3ddc6a}
+.aliben{margin:6px 0 10px;padding-left:18px}.aliben li{margin:2px 0}
+.alicampo{display:flex;flex-direction:column;gap:4px;font-size:13px;margin:6px 0}.alicampo input{font-size:16px}
+.aliembs{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}.aliembs button{min-height:40px;padding:0}.aliembs button.sel{outline:2px solid #f2b705;background:#3a2614!important}
+.aliembs svg{width:22px;height:22px}
+#abas.abas2 button{gap:3px!important;padding:0 2px!important;font-size:12px!important;letter-spacing:-.35px!important}
+#abas.abas2 .abtx{overflow:visible!important;text-overflow:clip!important}
+.aliemb svg,.aliemb svg *{stroke:#2a1a06!important}
+#abas.abas2 button[aria-current="true"] .abico svg{stroke:#1a1206!important}
 </style></style>
 </head>
 <body>
@@ -1000,7 +1029,7 @@ h2{margin:6px 0 8px}
 <path d="M256 160 L330 188 L330 262 C330 312 296 342 256 360 C216 342 182 312 182 262 L182 188 Z" fill="#e0352b" stroke="#fff3c4" stroke-width="10" stroke-linejoin="round"/>
 <path d="M214 236 l18 -26 l24 20 l24 -20 l18 26 l-8 42 h-68 z" fill="#f2b705" stroke="#8a5a00" stroke-width="5" stroke-linejoin="round"/>
 
-</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><button data-acao="jogar">Jogar</button><small>v68 · © Reino_De_Ferro+</small></div>
+</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><button data-acao="jogar">Jogar</button><small>v69 · © Reino_De_Ferro+</small></div>
 <header class="topo"><button class="perfil" id="perfilTopo" data-acao="perfil" aria-label="Perfil do Comandante"></button><div class="recs" id="recs"></div></header>
 <main id="tela"></main>
 <nav class="abas" id="abas">
@@ -1013,6 +1042,6 @@ h2{margin:6px 0 8px}
 </nav>
 <div class="modal" id="modal" hidden><div class="caixa" id="caixa" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast"></div>
-<script src="jogo.1bf12f35.js"></script>
+<script src="jogo.81731843.js"></script>
 </body>
 </html>
