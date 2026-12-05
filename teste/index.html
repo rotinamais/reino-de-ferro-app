@@ -1111,6 +1111,25 @@ body:is(.fundo-herois,.fundo-campanha,.fundo-mensagens,.fundo-guia,.fundo-alianc
 #abertura button.pronto{animation:aparece .4s ease-out, mopulso 1.8s ease-in-out .4s infinite!important}
 
 .comcard{position:relative;overflow:hidden}.comliana{position:absolute;right:-6px;top:30px;height:150px;opacity:.9;pointer-events:none}.comcard .comsaldo,.comcard .lin{position:relative;z-index:1}.comcard .comsaldo{max-width:62%}
+
+.relhead{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.relhead small{display:block;font-size:12px;line-height:1.35;margin-top:2px}
+.relsaldo{display:flex;flex-direction:column;align-items:flex-end;gap:4px;white-space:nowrap}
+.relh{margin:12px 2px 6px;font-size:15px}
+.relcard{border-left:3px solid var(--rc);background:linear-gradient(120deg,color-mix(in srgb,var(--rc) 18%,transparent),transparent 60%),rgba(12,16,24,.55)}
+.reltopo{display:flex;gap:10px;align-items:center}
+.reltopo b{display:block;font-size:15px}
+.reltopo small{display:block;font-size:12px}
+.reltopo small:first-of-type{color:var(--rc);font-weight:600}
+.relimg{border:none!important;background-color:transparent;filter:drop-shadow(0 0 8px color-mix(in srgb,var(--rc) 70%,transparent))}
+.relimg img{width:100%;height:100%;object-fit:contain}
+.relfrase{font-style:italic;font-size:12.5px;opacity:.85;margin:6px 0}
+.relcusto{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.relcusto span{display:flex;flex-direction:column;align-items:center;min-width:56px;flex:1;padding:4px 2px;border-radius:8px;background:rgba(255,255,255,.06)}
+.relcusto span b{font-size:12px}
+.relcusto span small{font-size:9.5px;opacity:.75;text-align:center;line-height:1.1}
+.relcusto .falta b{color:#ff8a7a}
+.relcusto .ok b{color:#6fe39a}
 </style></style>
 </head>
 <body>
@@ -1120,7 +1139,7 @@ body:is(.fundo-herois,.fundo-campanha,.fundo-mensagens,.fundo-guia,.fundo-alianc
 <path d="M256 160 L330 188 L330 262 C330 312 296 342 256 360 C216 342 182 312 182 262 L182 188 Z" fill="#e0352b" stroke="#fff3c4" stroke-width="10" stroke-linejoin="round"/>
 <path d="M214 236 l18 -26 l24 20 l24 -20 l18 26 l-8 42 h-68 z" fill="#f2b705" stroke="#8a5a00" stroke-width="5" stroke-linejoin="round"/>
 
-</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><div class="cargatx">Verificando atualizações…</div><button data-acao="jogar" disabled>Jogar</button><small>v80 · © Reino_De_Ferro+</small></div>
+</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><div class="cargatx">Verificando atualizações…</div><button data-acao="jogar" disabled>Jogar</button><small>v81 · © Reino_De_Ferro+</small></div>
 <header class="topo"><button class="perfil" id="perfilTopo" data-acao="perfil" aria-label="Perfil do Comandante"></button><div class="recs" id="recs"></div></header>
 <main id="tela"></main>
 <nav class="abas" id="abas">
@@ -1133,6 +1152,6 @@ body:is(.fundo-herois,.fundo-campanha,.fundo-mensagens,.fundo-guia,.fundo-alianc
 </nav>
 <div class="modal" id="modal" hidden><div class="caixa" id="caixa" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast"></div>
-<script src="jogo.54d0cef0.js"></script>
+<script src="jogo.55bc4467.js"></script>
 </body>
 </html>
