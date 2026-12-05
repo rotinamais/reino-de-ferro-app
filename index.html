@@ -15,7 +15,7 @@
 
 <title>Reino de Ferro</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Alegreya+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Cinzel+Decorative:wght@700;900&family=Alegreya+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 
 :root{color-scheme:light dark;
@@ -1179,6 +1179,44 @@ body.fundo-loja::before{content:'';position:fixed;inset:0;z-index:-1;background:
 .selsheet .sop span small{display:block;font-size:12px;font-weight:500;opacity:.85;margin-top:2px}
 .selsheet .sop.simg{min-height:84px;padding:10px 14px;background:linear-gradient(90deg,rgba(10,12,18,.88) 0%,rgba(10,12,18,.55) 55%,rgba(10,12,18,.15)),var(--simg) center 40%/cover no-repeat!important;font-size:17px;text-shadow:0 2px 4px #000}
 .selsheet .sop.simg.on{box-shadow:0 0 0 2px #f2b705,0 0 18px #f2b70566}
+
+#abas.abas2 .abico,#abas.abas2 .abico img{width:26px!important;height:26px!important}
+#abas.abas2 .abico img{object-fit:contain;filter:drop-shadow(0 1px 2px #000)}
+#abas.abas2 button[aria-current="true"] .abico img{filter:drop-shadow(0 0 3px #fff8)}
+.d2res{width:64px;height:64px;object-fit:contain;filter:drop-shadow(0 2px 6px #000);margin-bottom:-6px}
+.banres{width:72px;height:72px;object-fit:contain;display:block;margin:0 auto 4px;filter:drop-shadow(0 3px 8px #000)}
+.relbig{width:58px;height:58px;object-fit:contain;flex:none;filter:drop-shadow(0 2px 6px #000)}
+.relbt{width:22px;height:22px;vertical-align:-5px;object-fit:contain}
+.rellend{width:22px;height:22px;vertical-align:-4px;margin-left:5px;object-fit:contain}
+
+.selsheet.meia{align-items:flex-end!important;background:rgba(5,7,12,.72)!important;backdrop-filter:blur(2px)}
+.selsheet.meia .sbox{height:auto!important;max-height:78vh;overflow:auto;border-top:2px solid #f2b705!important;border-radius:20px 20px 0 0!important;
+  background:linear-gradient(180deg,rgba(14,12,10,.55),rgba(14,12,10,.88)),var(--sfundo) center/cover no-repeat!important;padding:14px 12px calc(16px + env(safe-area-inset-bottom))!important;box-shadow:0 -10px 30px #000a}
+.selsheet.meia .stit{position:static;background:none;padding:4px 6px 8px!important}
+.selsheet.meia .trgrid>div,.selsheet.meia .trcomo{background:rgba(12,14,20,.72)!important;backdrop-filter:blur(3px)}
+
+.ficha{background:radial-gradient(ellipse at 50% 30%,rgba(43,34,48,.45),rgba(17,20,28,.55) 70%)!important;backdrop-filter:blur(2px)}
+.ficha .ftopo h2{font-family:'Cinzel Decorative',Cinzel,Georgia,serif!important;font-weight:900;font-size:clamp(30px,8.5vw,40px)!important;letter-spacing:1px;line-height:1.1;
+  background:linear-gradient(180deg,#fff6d8 0%,#ffd36b 45%,#c9871a 100%);-webkit-background-clip:text;background-clip:text;color:transparent!important;filter:drop-shadow(0 2px 0 #3a2208) drop-shadow(0 0 10px #f2b70544)}
+.ficha .fstats{background:rgba(10,12,18,.45)!important}
+.fhab .habimg{width:64px;height:64px;object-fit:contain;filter:drop-shadow(0 2px 6px #000)}
+.fhab .habart{position:relative;background:none!important;border:0!important;width:64px;height:64px;display:inline-block}
+.fhab .habart b{position:absolute;right:-4px;bottom:-2px;background:#1a1206;border:1.5px solid #f2b705;border-radius:10px;padding:0 6px;font-size:12px;color:#ffd36b}
+
+.mojan{text-align:center}
+.mojan .mojimg .moimg{width:170px!important;height:170px!important;font-size:110px;display:inline-flex;align-items:center;justify-content:center;object-fit:contain;filter:drop-shadow(0 6px 16px #000) drop-shadow(0 0 20px color-mix(in srgb,var(--mc) 50%,transparent))}
+.mojan h2{font-family:'Cinzel Decorative',Cinzel,serif;color:#ffd36b;margin:4px 0;text-shadow:0 2px 6px #000}
+.mojan p{margin:8px 0}
+.mojan .card{text-align:left}
+.mocont{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.mocont span{display:inline-flex;align-items:center;gap:4px;padding:5px 9px;border-radius:10px;background:rgba(255,255,255,.07);font-size:13.5px}
+.moqtd{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:10px}
+.moqtd b{font-size:24px;min-width:44px}
+.moqtd button{min-width:52px}
+
+.somlin{display:grid;grid-template-columns:70px 1fr 44px;align-items:center;gap:8px;margin:8px 0}
+.somlin input{width:100%;accent-color:#f2b705}
+.somlin b{text-align:right}
 </style></style>
 </head>
 <body>
@@ -1188,7 +1226,7 @@ body.fundo-loja::before{content:'';position:fixed;inset:0;z-index:-1;background:
 <path d="M256 160 L330 188 L330 262 C330 312 296 342 256 360 C216 342 182 312 182 262 L182 188 Z" fill="#e0352b" stroke="#fff3c4" stroke-width="10" stroke-linejoin="round"/>
 <path d="M214 236 l18 -26 l24 20 l24 -20 l18 26 l-8 42 h-68 z" fill="#f2b705" stroke="#8a5a00" stroke-width="5" stroke-linejoin="round"/>
 
-</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><div class="cargatx">Verificando atualizações…</div><button data-acao="jogar" disabled>Jogar</button><small>v86 · © Reino_De_Ferro+</small></div>
+</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><div class="cargatx">Verificando atualizações…</div><button data-acao="jogar" disabled>Jogar</button><small>v87 · © Reino_De_Ferro+</small></div>
 <header class="topo"><button class="perfil" id="perfilTopo" data-acao="perfil" aria-label="Perfil do Comandante"></button><div class="recs" id="recs"></div></header>
 <main id="tela"></main>
 <nav class="abas" id="abas">
@@ -1201,6 +1239,6 @@ body.fundo-loja::before{content:'';position:fixed;inset:0;z-index:-1;background:
 </nav>
 <div class="modal" id="modal" hidden><div class="caixa" id="caixa" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast"></div>
-<script src="jogo.20005062.js"></script>
+<script src="jogo.25a4fe13.js"></script>
 </body>
 </html>
