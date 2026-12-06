@@ -1526,6 +1526,32 @@ body.compacto .lin.card>span.mute{min-width:0;overflow:hidden;text-overflow:elli
 #abas.abas2 .abtx{overflow:visible!important;text-overflow:clip!important;min-width:0}
 #abas.abas2 .abico img{transform:scale(1.1)}
 @media (max-width:370px){#abas.abas2 .abico,#abas.abas2 .abico img{width:28px!important;height:28px!important}#abas.abas2 button{font-size:11.5px!important}}
+
+
+.ftopo.ftopoh{display:block!important;text-align:center}
+.ftopo.ftopoh h2{font-size:clamp(22px,7vw,34px)!important;overflow-wrap:anywhere;margin:0 44px 6px!important}
+.eqfaixa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:8px 0 2px}
+.eqslot{display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 4px 7px!important;min-height:0!important;border:2px solid var(--rc)!important;border-radius:12px!important;background:linear-gradient(180deg,color-mix(in srgb,var(--rc) 22%,transparent),rgba(0,0,0,.45))!important;text-align:center}
+.eqslot .eqico{display:grid;place-items:center;width:58px;height:58px;font-size:26px;color:var(--rc)}.eqslot .eqtipo{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--rc);font-weight:800}
+.eqslot b{font-size:11.5px;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.eqslot em{font-style:normal;font-size:10.5px;color:#c9d1e0}
+.eqslot.vazio{border-style:dashed!important;opacity:.85}
+.eqgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.eqopt{position:relative;display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 4px!important;min-height:0!important;border:2px solid var(--rc)!important;border-radius:12px!important;background:linear-gradient(180deg,color-mix(in srgb,var(--rc) 20%,transparent),rgba(0,0,0,.45))!important;text-align:center}
+.eqopt b{font-size:11px;line-height:1.15}.eqopt small{font-size:10px;line-height:1.15}.eqopt em{font-style:normal;font-size:10px;color:#ffd24a}.eqopt.on{box-shadow:0 0 0 2px #ffd24a,0 0 14px #ffd24a66}
+.eqtop{position:absolute;left:5px;top:3px;font-style:normal;color:#ffd24a}
+.fhab span:not(.habart){width:54px!important;height:54px!important;border-radius:16px!important;border:0!important;position:relative;
+  background:conic-gradient(from 210deg,#ffffff33,transparent 30%,#ffffff22 55%,transparent 80%),linear-gradient(145deg,color-mix(in srgb,var(--sc,#e0533a) 90%,#fff 10%),#1a0d08)!important;
+  box-shadow:inset 0 0 0 2px #ffffff40,inset 0 -6px 12px #0008,0 4px 12px #000a,0 0 14px color-mix(in srgb,var(--sc,#e0533a) 55%,transparent);transform:rotate(45deg);font-size:0!important}
+.fhab span:not(.habart)>*{transform:rotate(-45deg)}
+.fhab span:not(.habart)::before{content:attr(data-l);transform:rotate(-45deg);font:900 20px/1 Cinzel,Georgia,serif;color:#fff;text-shadow:0 2px 4px #000}
+.fhab span:not(.habart) b{position:absolute;right:-6px;bottom:-6px;transform:rotate(-45deg);background:#120a05;border:1.5px solid #ffd24a;color:#ffd24a;border-radius:9px;padding:0 5px;font-size:11.5px!important;line-height:16px}
+.fhab{gap:6px}.fhab small{margin-top:6px!important;font-size:10.5px!important}
+#credconf{position:fixed;inset:0;z-index:21000;background:rgba(4,6,10,.75);display:grid;place-items:center;padding:18px}
+.ccbox{width:min(360px,100%);background:linear-gradient(180deg,#211a10,#12100c);border:2px solid #f2b705;border-radius:16px;padding:16px;text-align:center;box-shadow:0 10px 40px #000}
+.ccbox h3{margin:4px 0;font-size:19px}.ccbox p{margin:4px 0 8px}
+#moldprev{position:fixed;inset:0;z-index:20500;background:radial-gradient(ellipse at 50% 35%,#2a2014,#07080c 75%);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;text-align:center;overflow:auto}
+#moldprev .mpfig{width:min(320px,80vw)}#moldprev .mpfig svg{width:100%;height:auto}#moldprev h2{margin:6px 0 2px}#moldprev>button{max-width:420px}
+#moldprev .mpx{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10px);right:12px;width:40px!important;height:40px;min-height:0!important;border-radius:50%;border:2px solid #f2b705;background:#0b0f18;color:#f2b705;font-size:18px;padding:0}
 </style></style>
 </head>
 <body>
@@ -1535,7 +1561,7 @@ body.compacto .lin.card>span.mute{min-width:0;overflow:hidden;text-overflow:elli
 <path d="M256 160 L330 188 L330 262 C330 312 296 342 256 360 C216 342 182 312 182 262 L182 188 Z" fill="#e0352b" stroke="#fff3c4" stroke-width="10" stroke-linejoin="round"/>
 <path d="M214 236 l18 -26 l24 20 l24 -20 l18 26 l-8 42 h-68 z" fill="#f2b705" stroke="#8a5a00" stroke-width="5" stroke-linejoin="round"/>
 
-</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><div class="cargatx">Verificando atualizações…</div><button data-acao="jogar" disabled>Jogar</button><small>v153 · © Reino_De_Ferro+</small></div>
+</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><div class="cargatx">Verificando atualizações…</div><button data-acao="jogar" disabled>Jogar</button><small>v154 · © Reino_De_Ferro+</small></div>
 <header class="topo"><button class="perfil" id="perfilTopo" data-acao="perfil" aria-label="Perfil do Comandante"></button><div class="recs" id="recs"></div></header>
 <main id="tela"></main>
 <nav class="abas" id="abas">
@@ -1548,6 +1574,6 @@ body.compacto .lin.card>span.mute{min-width:0;overflow:hidden;text-overflow:elli
 </nav>
 <div class="modal" id="modal" hidden><div class="caixa" id="caixa" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast"></div>
-<script src="jogo.4ef535c0.js"></script>
+<script src="jogo.34bd7afa.js"></script>
 </body>
 </html>
