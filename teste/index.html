@@ -1696,6 +1696,24 @@ body.compacto h3,h3{font-size:clamp(17px,4.9vw,20px);line-height:1.2;margin:2px 
 .atlin{background:rgba(0,0,0,.3);border-radius:10px;padding:6px 9px;display:flex;flex-direction:column}.atlin b{font-size:14px}.atlin small{font-size:12px}
 .atnotas{margin:6px 0 0;padding-left:18px;font-size:12.5px}.atnotas li{margin:2px 0}
 .atmapa button{display:flex;flex-direction:column;align-items:center;line-height:1.15}.atmapa button small{font-size:11px;font-weight:400;opacity:.85}
+
+.lianafab.lviva{display:block;padding:0;border:0;background:none;box-shadow:none;border-radius:0;width:96px;height:148px;right:4px;bottom:calc(var(--navh, 84px) + 12px)!important;overflow:visible;-webkit-tap-highlight-color:transparent}
+.lianafab.lviva.mini{padding:0;transform:scale(.72);transform-origin:100% 100%}
+.lviva .lvcorpo{position:absolute;inset:0;transform-origin:50% 100%;animation:lvresp 3.6s ease-in-out infinite}
+.lviva .lvcorpo img{position:absolute;bottom:0;left:50%;width:auto;height:100%;max-width:none;transform:translateX(-50%);border:0;border-radius:0;background:none;object-fit:contain;opacity:0;transition:opacity .7s;filter:drop-shadow(0 4px 6px #000c) drop-shadow(0 0 10px #f2b70544)}
+.lviva .lvcorpo img.on{opacity:1}
+.lviva .lvsombra{position:absolute;left:18%;right:18%;bottom:-4px;height:10px;border-radius:50%;background:radial-gradient(#000a,transparent 70%);animation:lvsom 3.6s ease-in-out infinite;z-index:-1}
+.lviva .lvrot{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);white-space:nowrap;font-size:11.5px;font-weight:800;color:#ffd24a;text-shadow:0 1px 3px #000,0 0 6px #000;letter-spacing:.02em}
+.lianafab.lviva.mini .lvrot{display:none}
+.lviva .lvdot{position:absolute;top:8px;right:6px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:#e0352b;color:#fff;font-style:normal;font-size:12px;font-weight:800;line-height:20px;text-align:center;box-shadow:0 0 0 2px #1a1408;animation:lvpulso 1.6s ease-in-out infinite}
+.lviva .lvbal{position:absolute;right:62px;top:6px;width:max-content;max-width:190px;padding:7px 10px;border-radius:14px 14px 4px 14px;background:#1a1408f0;border:1px solid #f2b705;color:#f3efe6;font-size:12.5px;font-weight:700;line-height:1.25;text-align:left;white-space:normal;opacity:0;transform:translateY(6px) scale(.9);transform-origin:100% 100%;transition:opacity .3s,transform .3s;pointer-events:none;box-shadow:0 4px 12px #000a}
+.lviva .lvbal.on{opacity:1;transform:none}
+.lviva.pula .lvcorpo{animation:lvpula .45s ease-out,lvresp 3.6s ease-in-out .45s infinite}
+@keyframes lvresp{0%,100%{transform:translateY(0) rotate(0) scaleY(1)}25%{transform:translateY(-2px) rotate(-1.2deg) scaleY(1.012)}50%{transform:translateY(-4px) rotate(0) scaleY(1.02)}75%{transform:translateY(-2px) rotate(1.2deg) scaleY(1.012)}}
+@keyframes lvsom{0%,100%{transform:scaleX(1);opacity:1}50%{transform:scaleX(.86);opacity:.7}}
+@keyframes lvpula{0%{transform:translateY(0) scale(1)}35%{transform:translateY(-16px) scale(1.06,.96)}70%{transform:translateY(0) scale(.97,1.03)}100%{transform:none}}
+@keyframes lvpulso{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+@media (prefers-reduced-motion:reduce){.lviva .lvcorpo,.lviva .lvsombra,.lviva .lvdot{animation:none}}
 </style></style>
 </head>
 <body>
@@ -1705,7 +1723,7 @@ body.compacto h3,h3{font-size:clamp(17px,4.9vw,20px);line-height:1.2;margin:2px 
 <path d="M256 160 L330 188 L330 262 C330 312 296 342 256 360 C216 342 182 312 182 262 L182 188 Z" fill="#e0352b" stroke="#fff3c4" stroke-width="10" stroke-linejoin="round"/>
 <path d="M214 236 l18 -26 l24 20 l24 -20 l18 26 l-8 42 h-68 z" fill="#f2b705" stroke="#8a5a00" stroke-width="5" stroke-linejoin="round"/>
 
-</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><div class="cargatx">Verificando atualizações…</div><button data-acao="jogar" disabled>Jogar</button><small>v203 · © Reino_De_Ferro+</small></div>
+</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><div class="cargatx">Verificando atualizações…</div><button data-acao="jogar" disabled>Jogar</button><small>v204 · © Reino_De_Ferro+</small></div>
 <header class="topo"><button class="perfil" id="perfilTopo" data-acao="perfil" aria-label="Perfil do Comandante"></button><div class="recs" id="recs"></div></header>
 <main id="tela"></main>
 <nav class="abas" id="abas">
@@ -1718,6 +1736,6 @@ body.compacto h3,h3{font-size:clamp(17px,4.9vw,20px);line-height:1.2;margin:2px 
 </nav>
 <div class="modal" id="modal" hidden><div class="caixa" id="caixa" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast"></div>
-<script src="jogo.6840e44f.js"></script>
+<script src="jogo.7710bc50.js"></script>
 </body>
 </html>
