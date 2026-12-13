@@ -1763,6 +1763,31 @@ body.compacto h3,h3{font-size:clamp(17px,4.9vw,20px);line-height:1.2;margin:2px 
 .selsheet .sop.sher small{color:var(--rc);opacity:1;font-weight:700}
 .eq .gq{display:inline-flex;flex-direction:column;align-items:center;line-height:1.1}
 .eq .gq small{font-size:11px;font-weight:600;opacity:.85;margin-top:2px}
+
+#modal.vrmodal{background:radial-gradient(ellipse at 50% 30%,#3a0d0d 0%,#140608 60%,#07030a 100%)!important}
+#modal.vrmodal #caixa{background:transparent!important;border:0!important;box-shadow:none!important}
+.vrjan{position:relative;min-height:calc(100dvh - 230px);display:flex;flex-direction:column;padding:4px 4px 0;color:#f3e6dc}
+.vrjan::before{content:'';position:fixed;inset:0;background:repeating-linear-gradient(0deg,#ff2a2a0d 0 2px,transparent 2px 5px);animation:vrscan 6s linear infinite;pointer-events:none}
+@keyframes vrscan{to{transform:translateY(40px)}}
+.vrtopo{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#ff6b5a}
+.vrdots{display:flex;gap:5px}.vrdots i{width:8px;height:8px;border-radius:50%;background:#ffffff26}.vrdots i.ja{background:#ff6b5a88}.vrdots i.on{background:#ff6b5a;box-shadow:0 0 8px #ff3b2b}
+.vrliana{display:block;margin:8px auto -26px;height:min(46dvh,400px);max-width:90%;object-fit:contain;filter:drop-shadow(0 0 22px #ff3b2b55) drop-shadow(0 8px 10px #000c);animation:vrentra .6s ease-out;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+@keyframes vrentra{from{opacity:0;transform:translateY(16px) scale(.97)}}
+.vrbal{position:relative;z-index:1;margin:0 2px;padding:14px 16px;border-radius:18px;background:rgba(20,8,10,.88);border:1px solid #ff6b5a66;box-shadow:0 0 30px #ff2a2a33;animation:vrentra .5s ease-out}
+.vrbal h2{margin:0 0 6px;font-size:24px;color:#ffb04a;text-shadow:0 0 12px #ff5a1f66}.vrbal p{margin:0;font-size:16px;line-height:1.45}
+.vrsem .vrbal{margin-top:10px}
+.vrgrade{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+.vrmaq{position:relative;text-align:center;animation:vrcai 1.4s ease-in var(--d) both}
+.vrmaq .fig{width:100%;height:auto;max-height:110px;filter:grayscale(.2) sepia(.4) hue-rotate(-20deg) saturate(2) drop-shadow(0 0 8px #ff2a2a88);animation:vrglitch 2.2s steps(2) var(--d) infinite}
+.vrmaq small{display:block;font-size:10.5px;font-weight:700;color:#ffb3a8;line-height:1.1}
+.vrmaq::after{content:'✕';position:absolute;top:28%;left:50%;transform:translateX(-50%);font-size:44px;font-weight:900;color:#ff2a2a;text-shadow:0 0 10px #000;opacity:0;animation:vrx .4s ease-out calc(var(--d) + 1.2s) forwards}
+@keyframes vrcai{0%{opacity:0;transform:translateY(-10px)}30%{opacity:1;transform:none}100%{opacity:.75;transform:translateY(4px) rotate(-3deg)}}
+@keyframes vrglitch{0%,92%{transform:none}94%{transform:translateX(-3px) skewX(6deg)}96%{transform:translateX(3px)}}
+@keyframes vrx{to{opacity:.9}}
+.vrpremio{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.vrpremio span{padding:6px 10px;border-radius:12px;background:#2a1a08;border:1px solid #f2b70588;font-size:14px}
+.vrbts{position:sticky;bottom:0;z-index:2;background:linear-gradient(transparent,#07030aee 30%);display:grid;grid-template-columns:1fr 2fr;gap:8px;margin-top:auto;padding:12px 2px calc(12px + env(safe-area-inset-bottom))}
+.vrbts button{min-height:52px;font-size:16px}
+@media (prefers-reduced-motion:reduce){.vrjan::before,.vrmaq,.vrmaq .fig,.vrliana,.vrbal{animation:none}}
 </style></style>
 </head>
 <body>
@@ -1772,7 +1797,7 @@ body.compacto h3,h3{font-size:clamp(17px,4.9vw,20px);line-height:1.2;margin:2px 
 <path d="M256 160 L330 188 L330 262 C330 312 296 342 256 360 C216 342 182 312 182 262 L182 188 Z" fill="#e0352b" stroke="#fff3c4" stroke-width="10" stroke-linejoin="round"/>
 <path d="M214 236 l18 -26 l24 20 l24 -20 l18 26 l-8 42 h-68 z" fill="#f2b705" stroke="#8a5a00" stroke-width="5" stroke-linejoin="round"/>
 
-</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><div class="cargatx">Verificando atualizações…</div><button data-acao="jogar" disabled>Jogar</button><small>v239 · © Reino_De_Ferro+</small></div>
+</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><div class="cargatx">Verificando atualizações…</div><button data-acao="jogar" disabled>Jogar</button><small>v241 · © Reino_De_Ferro+</small></div>
 <header class="topo"><button class="perfil" id="perfilTopo" data-acao="perfil" aria-label="Perfil do Comandante"></button><div class="recs" id="recs"></div></header>
 <main id="tela"></main>
 <nav class="abas" id="abas">
@@ -1785,6 +1810,6 @@ body.compacto h3,h3{font-size:clamp(17px,4.9vw,20px);line-height:1.2;margin:2px 
 </nav>
 <div class="modal" id="modal" hidden><div class="caixa" id="caixa" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast"></div>
-<script src="jogo.78a5f205.js"></script>
+<script src="jogo.298de749.js"></script>
 </body>
 </html>
