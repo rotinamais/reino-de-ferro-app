@@ -2291,6 +2291,25 @@ html body #modal #caixa .qobras, html body #modal #caixa .qfixa, html body #moda
 .lianafab[data-novos]::after{display:none}
 
 .lavnome{display:none!important}
+
+.lpd{border:1px solid rgba(255,210,74,.45);background:linear-gradient(135deg,rgba(242,183,5,.14),rgba(0,0,0,.25))}
+.lpd.pronto{box-shadow:0 0 0 1px rgba(255,210,74,.35),0 0 16px rgba(255,210,74,.25)}
+.lpd .lrectx{flex:1;min-width:0}
+.lpd .lrectx b{font-size:16px;color:#ffe08a}
+.lpdbt{flex:none;padding:9px 12px;font-weight:800;border-radius:12px;white-space:nowrap}
+.lpdbt[disabled]{opacity:.45;filter:grayscale(.6)}
+.lpd.pronto .lpdbt{animation:lpdpulso 1.6s ease-in-out infinite}
+@keyframes lpdpulso{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+
+.lgd.ok{opacity:1!important;background:linear-gradient(160deg,rgba(61,220,106,.38),rgba(30,120,60,.30))!important;border:1px solid rgba(111,227,154,.55)}
+.lgd.ok span{color:#c9ffd8!important;font-weight:900;text-shadow:0 0 6px rgba(61,220,106,.7)}
+.lgd.ok small{color:#c9ffd8!important}
+
+.lunif{padding-bottom:6px}
+.lunit{display:flex;flex-direction:column;margin-bottom:4px}.lunit b{font-size:16px}.lunit small{color:var(--mute,#99a);font-size:12px}
+.lunif .lsec{border-top:1px solid rgba(255,255,255,.09);padding-top:8px;margin-top:8px}
+.lunif .lsec>.card,.lunif .lsec .ldes{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important}
+.lunif .lsec h3{font-size:14.5px}
 </style></style>
 </head>
 <body>
@@ -2300,7 +2319,7 @@ html body #modal #caixa .qobras, html body #modal #caixa .qfixa, html body #moda
 <path d="M256 160 L330 188 L330 262 C330 312 296 342 256 360 C216 342 182 312 182 262 L182 188 Z" fill="#e0352b" stroke="#fff3c4" stroke-width="10" stroke-linejoin="round"/>
 <path d="M214 236 l18 -26 l24 20 l24 -20 l18 26 l-8 42 h-68 z" fill="#f2b705" stroke="#8a5a00" stroke-width="5" stroke-linejoin="round"/>
 
-</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><div class="cargatx">Verificando atualizações…</div><button data-acao="jogar" disabled>Jogar</button><small>v335 · © Reino_De_Ferro+</small></div>
+</svg></div><h1>Reino de Ferro</h1><p>Valdora precisa de engenheiros</p><div class="carga"><i></i></div><div class="cargatx">Verificando atualizações…</div><button data-acao="jogar" disabled>Jogar</button><small>v336 · © Reino_De_Ferro+</small></div>
 <header class="topo"><button class="perfil" id="perfilTopo" data-acao="perfil" aria-label="Perfil do Comandante"></button><div class="recs" id="recs"></div></header>
 <main id="tela"></main>
 <nav class="abas" id="abas">
@@ -2313,6 +2332,6 @@ html body #modal #caixa .qobras, html body #modal #caixa .qfixa, html body #moda
 </nav>
 <div class="modal" id="modal" hidden><div class="caixa" id="caixa" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast"></div>
-<script src="jogo.28877b66.js"></script>
+<script src="jogo.04a7146c.js"></script>
 </body>
 </html>
